@@ -1,0 +1,6 @@
+{
+  "name": "Lean Process Analyzer",
+  "description": "An AI-powered tool for manufacturing and work-study analysts. Upload a video of a process, and the application will perform a detailed analysis, breaking it down into value-added steps and identifying operational wastes with suggestions for improvement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
